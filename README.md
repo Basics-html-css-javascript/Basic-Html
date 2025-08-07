@@ -44,5 +44,3 @@ This project demonstrates a collection of **basic HTML elements** commonly used 
 
 ---
 
-## 📂 File Structure
-
